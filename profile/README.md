@@ -5,7 +5,7 @@
   Banner (recommended): upload a 1280x320 image to profile/banner.png in this
   repository, then remove the comment markers around the banner line below.
 -->
-<!-- <p align="center"><a href="https://www.enreap.com"><img src="https://raw.githubusercontent.com/enreap/.github/main/profile/banner.png" alt="enreap" width="100%"></a></p> -->
+<p align="center"><a href="https://www.enreap.com"><img src="https://raw.githubusercontent.com/enreap/.github/main/profile/banner.png" alt="enreap" width="100%"></a></p>
  
 ## About enreap
  
